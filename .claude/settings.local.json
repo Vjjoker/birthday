@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:Users33171Desktopbirthday *)",
+      "Bash(/usr/bin/ls -la /c/Users/33171/Desktop/birthday)",
+      "Bash(/c/Windows/System32/cmd.exe /c \"dir C:\\\\Users\\\\33171\\\\Desktop\\\\birthday\")",
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Bash(npx --version)",
+      "Bash(curl --version)",
+      "Bash(/c/Windows/System32/where.exe curl *)",
+      "Bash(/c/Windows/System32/where.exe git *)",
+      "Bash(/c/Windows/System32/where.exe node *)",
+      "Bash(/c/Windows/System32/cmd.exe /c \"where curl 2>nul & where git 2>nul & where node 2>nul & where npm 2>nul\")",
+      "Bash(\"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" --version)",
+      "Bash(/c/Windows/System32/cmd.exe /c \"git --version 2>nul\")",
+      "Bash(/c/Windows/System32/winget.exe install *)",
+      "Bash(e:/Git/cmd/git.exe *)",
+      "Bash(c:/Users/33171/AppData/Local/Programs/Python/Python313/python.exe *)"
+    ]
+  }
+}
